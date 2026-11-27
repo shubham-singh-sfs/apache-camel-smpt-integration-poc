@@ -1,0 +1,8 @@
+services:
+  sftp:
+    image: atmoz/sftp
+    ports:
+      - "2222:22"
+    command: shubham:pass123:1001::upload
+    volumes:
+      - ./sftp-data:/home/shubham/upload
