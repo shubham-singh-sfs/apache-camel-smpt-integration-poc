@@ -6,3 +6,8 @@ services:
     command: shubham:pass123:1001::upload
     volumes:
       - ./sftp-data:/home/shubham/upload
+
+  mongodb:
+    image: mongo:8
+    ports:
+      - "27017:27017"
